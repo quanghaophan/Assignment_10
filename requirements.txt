@@ -1,0 +1,5 @@
+# Required packages for Assignment 10: Pinecone Similarity Search
+# Install with: pip install -r requirements.txt
+
+pinecone>=3.0.0
+openai>=1.0.0
